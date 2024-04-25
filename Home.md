@@ -4,7 +4,7 @@ Welcome to the  $\text{\color{lightgreen}Download\color{darkgreen}Assistant \col
 
 This Wiki provides comprehensive documentation on how to utilize the DownloadAssistant and its functionalities. It also includes examples demonstrating the assistant's usage in a Console Application with C#.
 
-All examples are implemented using .Net6 and Visual Studio 2022.
+All examples are implemented using .Net 6 and Visual Studio 2022.
 
 ## Purpose
 What is the purpose of the DownloadAssistant?
@@ -16,4 +16,4 @@ What is the purpose of the DownloadAssistant?
 
 ## Installation
 
-This package will soon be available on NuGet for convenient downloading and installation.
+This package is available on [NuGet](https://www.nuget.org/packages/Shard.DownloadAssistant) for convenient downloading and installation.
