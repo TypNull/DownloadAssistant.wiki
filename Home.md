@@ -1,18 +1,29 @@
 <img src="https://github.com/TypNull/DownloadAssistant/blob/85bb7dc6a093b48b1d7a02b543a1da3ba6cac91f/logo.png" height="100" align="right"/>
 
-Welcome to the  $\text{\color{lightgreen}Download\color{darkgreen}Assistant \color{lightblue}wiki}$! 
+Welcome to the  $\text{\color{orange}Download \color{gray}Assistant \color{orange}Wiki}$! 
 
-This Wiki provides comprehensive documentation on how to utilize the DownloadAssistant and its functionalities. It also includes examples demonstrating the assistant's usage in a Console Application with C#.
+This Wiki provides comprehensive documentation on how to utilize the Download Assistant and its functionalities. It also includes examples demonstrating the assistant's usage in a Console Application with C#.
 
 All examples are implemented using .Net 6 and Visual Studio 2022.
 
 ## Purpose
-What is the purpose of the DownloadAssistant?
 
-- The DownloadAssistant is designed for applications that require efficient file downloads without compromising application responsiveness. 
-- It serves as a download manager for web scrapers, allowing easy separation of processes for downloading large and small files, such as videos or HTML files containing video URLs. 
-- It is suitable for anyone seeking a streamlined approach to file downloads for their own applications, eliminating the need to develop the handling process from scratch. 
-- It can be used as a replacement for the outdated WebClient.
+- **Download Manager for Web Scrapers**:
+  - Designed for applications that require efficient file downloads without compromising application responsiveness.
+  - The library serves as a download manager specifically tailored for web scrapers.
+  - It allows easy separation of processes for downloading large and small files, including videos or HTML files containing video URLs.
+
+- **Streamlined File Downloads**:
+  - Whether you're a beginner or an experienced developer, the Download Assistant simplifies the process of downloading desired files.
+  - Its intuitive classes offer a seamless user experience and robust download capabilities.
+
+- **Automatic Retries and Throttling**:
+  - Worried about failed downloads? The Assistant automatically retries downloads to ensure successful completion.
+  - Additionally, if the server throttles the connection, the assistant can download files in parts, significantly speeding up the process.
+
+- **Efficiency and Convenience**:
+  - Developers can integrate the Download Assistant into their applications without building the handling process from scratch.
+  - It can replace the outdated WebClient and provides a more efficient solution for file downloads.
 
 ## Installation
 
